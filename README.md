@@ -8,7 +8,7 @@ Open `index.html` in a browser.
 ## Required official brand asset
 Place the official, unmodified AURON logo image at:
 
-`assets/auron-logo.png`
+`auron-logo.png`
 
 The homepage references this exact path in the header and hero. Do not substitute a recreated logo.
 
