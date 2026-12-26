@@ -13,7 +13,7 @@ Place the official, unmodified AURON logo image at:
 The homepage references this exact path in the header and hero. Do not substitute a recreated logo.
 
 ## Deployment
-This is a static HTML website and can be hosted on Cloudflare Pages Free. No server, database, paid framework, or build step is required.
+This is a static HTML website deployed as a Cloudflare Worker with static assets. The repository is connected to Cloudflare Workers Builds; pushes to the `main` branch trigger production builds. No application server, database, paid framework, or separate build command is required.
 
 ## Contact details
 - Email: auronglobalventures@gmail.com
